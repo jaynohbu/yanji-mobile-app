@@ -2,7 +2,7 @@
   "expo": {
     "name": "Yanji Restaurant",
     "slug": "yanji-app",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "description": "Restaurant management and ordering platform for restaurant staff, managers, and partners. Access via direct link only.",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",

@@ -4,7 +4,7 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 
 ## iOS release version
 
-The iOS, Expo, and npm package version is **1.0.4**.
+The iOS, Expo, and npm package version is **1.0.5**.
 Keep `app.json`, the iOS `Info.plist`, Xcode `MARKETING_VERSION`, and package
 metadata in sync when updating the release version. Production EAS builds manage
 and increment the build number remotely.
